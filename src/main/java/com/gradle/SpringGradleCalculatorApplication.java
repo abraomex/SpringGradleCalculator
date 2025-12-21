@@ -6,6 +6,10 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 @SpringBootApplication
 public class SpringGradleCalculatorApplication {
 
+    public static void main(String[] args) {
+        SpringApplication.run(SpringGradleCalculatorApplication.class, args);
+    }
+
     public int add(int a, int b) {
         return a + b;
     }
@@ -22,5 +26,4 @@ public class SpringGradleCalculatorApplication {
         if (b == 0) throw new IllegalArgumentException("Cannot divide by zero");
         return a / b;
     }
-
 }
